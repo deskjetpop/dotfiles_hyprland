@@ -1,0 +1,80 @@
+* {
+    border: none;
+    border-radius: 0;
+    font-family: "JetBrainsMono Nerd Font", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 13px; /* Fonte menor para caber na barra fina */
+    min-height: 0;
+}
+
+window#waybar {
+    background: transparent; /* Deixa o fundo invisível para destacar os módulos */
+}
+
+/* Estilo geral para todos os módulos (Efeito Pílula Fina) */
+#workspaces,
+#window,
+#clock,
+#network,
+#pulseaudio,
+#battery,
+#custom-power {
+    background-color: #1e1e2e;
+    color: #cdd6f4;
+    padding: 0px 10px; /* Pouco padding nas laterais */
+    margin: 2px 3px;   /* Margem pequena para não encostar no topo */
+    border-radius: 8px; /* Cantos arredondados sutis */
+}
+
+/* Botão de Power específico (Slim) */
+#custom-power {
+    background-color: #f38ba8;
+    color: #11111b;
+    font-weight: bold;
+    padding: 0px 8px;
+}
+
+/* Workspaces mais compactos */
+#workspaces button {
+    padding: 0px 5px;
+    color: #f5e0dc;
+}
+
+#workspaces button.active {
+    color: #a6e3a1;
+}
+
+#workspaces button.urgent {
+    color: #f38ba8;
+}
+
+#mpris {
+    background-color: #1db954; /* Verde Spotify */
+    color: #191414; /* Texto preto para contrastar */
+    border-radius: 15px;
+    padding: 0 15px;
+    margin: 4px 0;
+    font-weight: bold;
+}
+
+#mpris.paused {
+    background-color: #333333; /* Cinza quando pausado */
+    color: #ffffff;
+}
+#bluetooth {
+    background-color: #0082fc; /* Azul Bluetooth */
+    color: #ffffff;
+    border-radius: 15px;
+    padding: 0 12px;
+    margin: 4px 5px;
+    font-weight: bold;
+}
+
+#bluetooth.disabled {
+    background-color: #444444;
+    color: #bbbbbb;
+}
+
+#bluetooth.connected {
+    background-color: #0056a4;
+    color: #ffffff;
+}
